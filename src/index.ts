@@ -6,7 +6,7 @@
 
 import { Env, ChatMessage } from "./types";
 
-const MODEL_ID = "@cf/meta/llama-3.1-8b-instruct-fp8";
+const MODEL_ID = "@cf/meta/llama-3.1-8b-instruct-fast";
 
 /**
  * Everything the AI is allowed to know about Wagiha.

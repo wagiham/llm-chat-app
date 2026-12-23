@@ -152,8 +152,11 @@ RESPONSE RULES
  * /design-portfolio path.
  */
 const ALLOWED_ORIGINS = new Set([
-	"https://wagiham.github.io",
-	"https://llm-chat-app.wj-mariam5.workers.dev",
+  "https://wagiham.github.io",
+  "https://wagihamariam.com",
+  "https://www.wagihamariam.com",
+  "https://wagiha-portfolio.vercel.app",
+  "https://llm-chat-app.wj-mariam5.workers.dev",
 ]);
 
 type PortfolioChatBody = {
